@@ -6,6 +6,8 @@ identity:
   description:
     en_US: Check a pasted chess score before importing it into a study or lesson.
   icon: icon.svg
+  tags:
+    - education
 tools:
   - tools/pgn_gate.yaml
 extra:

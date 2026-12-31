@@ -7,6 +7,8 @@ label:
 description:
   en_US: Replay a chess score with its variations and report the first problem, line, column, branch and last legal position.
 icon: icon.svg
+tags:
+  - education
 resource:
   memory: 268435456
   permission: {}
