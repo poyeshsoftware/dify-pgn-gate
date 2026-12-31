@@ -1,0 +1,5 @@
+# Data flow and deletion
+
+The publisher collects no personal data through the plugin and shares no game data with third parties. The tool accepts one pasted game. Use fictitious players and remove names, ratings, places, secret links and personal comments before running a workflow. The plugin does not need a credential. It makes no network requests, creates no files, keeps no database and includes no analytics. The host still receives the full input, including headers and comments. A Dify workspace may store runs or pass them to later nodes. Review its access rules and retention settings before sharing the workflow.
+
+A response can reveal a chess position, result, a move that matched the chess token grammar, a count of comments and a branch location. Combinations of positions can identify games. The tool drops player headers and comment text from the response. It is not an anonymisation system. Delete runs through your workspace administrator. The plugin author has no access to those records. For support, use a small invented reproduction in the project issue tracker. Never paste an original private scoresheet into an issue.

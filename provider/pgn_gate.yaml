@@ -1,0 +1,13 @@
+identity:
+  author: poyeshsoftware
+  name: pgn_gate
+  label:
+    en_US: PGN Gate
+  description:
+    en_US: Check a pasted chess score before importing it into a study or lesson.
+  icon: icon.svg
+tools:
+  - tools/pgn_gate.yaml
+extra:
+  python:
+    source: provider/pgn_gate.py

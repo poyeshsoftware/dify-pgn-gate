@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+**/__pycache__/
+.git/
+.gitignore
+.env*
+.difyignore
+examples/
+tests/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.difypkg
+.DS_Store
+**/.DS_Store

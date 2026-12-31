@@ -1,0 +1,22 @@
+identity:
+  name: pgn_gate
+  author: poyeshsoftware
+  label:
+    en_US: Check a chess score
+description:
+  human:
+    en_US: Replay one standard chess game with annotated variations. Return a JSON report, including a position for corrective review.
+  llm: Use for a single PGN in standard chess. Preserve the exact submitted text. Never infer moves, fetch a URL or convert a player's name into a move. A format error does not prove that the underlying game is illegal.
+parameters:
+  - name: pgn
+    type: string
+    required: true
+    label:
+      en_US: PGN text
+    human_description:
+      en_US: Paste one score with a result marker. Use an asterisk for an unfinished game. Do not include personal data.
+    llm_description: One unmodified chess score in the documented PGN subset, including all side branches, up to 65536 characters.
+    form: llm
+extra:
+  python:
+    source: tools/pgn_gate.py
